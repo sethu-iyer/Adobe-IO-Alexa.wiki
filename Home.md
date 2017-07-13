@@ -39,11 +39,11 @@ Built-in Intents
 ````
 Next Create Custom Slot Types and slot offers as under
 
-   Tablet
+   1) Tablet
 
-   Mobile
+   2) Mobile
 
-   Laptop
+   3) Laptop
 
 Edit Sample Utterances as below
 "fetchreport to fetch offer"
